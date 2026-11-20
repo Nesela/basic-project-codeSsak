@@ -1,0 +1,53 @@
+
+/* 답변 채택 버튼 */
+.answer-adopt-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 8px 14px;
+  height: 47px;
+
+  background-color: #ffffff;
+  color: #16a34a;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* 마우스를 올렸을 때 */
+.answer-adopt-btn:hover:not(:disabled) {
+  background-color: #f0fdf4;
+  border-color: #16a34a;
+}
+
+/* 버튼 클릭 시 */
+.answer-adopt-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* 비활성화 상태 */
+.answer-adopt-btn:disabled {
+  background-color: #f3f4f6;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* 채택된 답변 표시 */
+.answer-adopted-badge {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 4px 10px;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    vertical-align: middle;
+}

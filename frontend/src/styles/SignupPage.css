@@ -1,0 +1,155 @@
+
+.signup-page {
+  min-height: 100vh;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+  box-sizing: border-box;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.signup-container {
+  width: 420px;
+  max-width: 100%;
+}
+
+.signup-logo {
+  display: block;
+  width: 230px;
+  height: auto;
+  margin: 0 auto 45px;
+}
+
+.signup-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.signup-container label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.signup-container input,
+.signup-container select {
+  height: 48px;
+  min-width: 0;
+  width: 100%;
+  padding: 0 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  background-color: white;
+  color: #222;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.signup-container input:focus,
+.signup-container select:focus {
+  outline: none;
+  border-color: #35aa39;
+}
+
+.signup-input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.signup-input-row button {
+  min-width: 78px;
+  padding: 0 10px;
+  border: 1px solid #35aa39;
+  border-radius: 7px;
+  background-color: white;
+  color: #35aa39;
+  cursor: pointer;
+}
+
+.signup-input-row button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.signup-submit {
+  margin-top: 25px;
+  height: 50px;
+  border: none;
+  border-radius: 7px;
+  background-color: #35aa39;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signup-submit:hover {
+  background-color: #2b9230;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin: 0;
+}
+
+.auth-time {
+  color: #e35b45;
+  font-size: 13px;
+  margin: 2px 0;
+}
+
+.auth-success {
+  color: #35aa39;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+/* 하단 링크 */
+.signup-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.signup-links a {
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.signup-links a:hover {
+  color: #35aa39;
+  text-decoration: underline;
+}
+
+.signup-divider {
+  color: #ccc;
+}
+
+
+/* 휴대폰 인증 완료 표시 */
+.signup-verified {
+  display: flex;
+  align-items: center;
+  align-self: center;
+  color: #35aa39;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+
+/* 회원가입 오류 메시지 */
+.signup-error {
+  color: #e53935;
+  font-size: 12px;
+  margin-top: 5px;
+  margin-bottom: 0;
+  text-align: left;
+}

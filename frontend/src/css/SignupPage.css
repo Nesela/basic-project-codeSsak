@@ -1,0 +1,188 @@
+
+/* 전체 페이지 */
+.signup-page {
+  min-height: 100vh;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+  box-sizing: border-box;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+/* 회원가입 컨테이너 */
+.signup-container {
+  width: 420px;
+  max-width: 100%;
+}
+
+/* 로고 */
+.signup-logo {
+  display: block;
+  width: 230px;
+  height: auto;
+  margin: 0 auto 45px;
+}
+
+/* 제목 */
+.signup-title {
+  text-align: center;
+  font-size: 22px;
+  margin: 0 0 25px;
+}
+
+/* 회원가입 폼 */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* 입력 항목 */
+.signup-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* 입력창 및 select */
+.signup-field input,
+.signup-field select {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  padding: 0 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  background-color: white;
+  color: #222;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* 포커스 */
+.signup-field input:focus,
+.signup-field select:focus {
+  outline: none;
+  border-color: #35aa39;
+}
+
+/* 비활성화 */
+.signup-field input:disabled {
+  background-color: #f5f5f5;
+  color: #777;
+}
+
+/* 입력창과 버튼 한 줄 */
+.signup-input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.signup-input-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+/* 중복 확인 / 인증번호 버튼 */
+.signup-input-row button {
+  flex-shrink: 0;
+  min-width: 100px;
+  height: 48px;
+  padding: 0 10px;
+  border: 1px solid #35aa39;
+  border-radius: 7px;
+  background-color: white;
+  color: #35aa39;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.signup-input-row button:hover {
+  background-color: #f0faf0;
+}
+
+.signup-input-row button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 인증 성공 표시 */
+.signup-verified,
+.signup-success {
+  color: #35aa39;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.signup-success {
+  margin: 8px 0 0;
+}
+
+/* 인증번호 타이머 */
+.signup-timer {
+  margin: 8px 0 0;
+  color: #e53935;
+  font-size: 13px;
+}
+
+/* 오류 메시지 */
+.signup-error {
+  color: #e53935;
+  font-size: 13px;
+  margin: 8px 0 0;
+}
+.nickname-error{
+  color:#e53935;
+  font-size: 13px;
+  margin: 8px 0 0;
+}
+/* 회원가입 버튼 */
+.signup-submit {
+  width: 100%;
+  height: 50px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 7px;
+  background-color: #35aa39;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signup-submit:hover:not(:disabled) {
+  background-color: #2b9230;
+}
+
+.signup-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* 하단 링크 */
+.signup-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.signup-links a {
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.signup-links a:hover {
+  color: #35aa39;
+  text-decoration: underline;
+}
+
+.signup-divider {
+  color: #ccc;
+}

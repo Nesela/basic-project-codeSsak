@@ -1,0 +1,384 @@
+
+/* 전체 페이지 */
+.board-create-page {
+    min-height: 100vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+    box-sizing: border-box;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+/* 게시글 작성 컨테이너 */
+.board-create-container {
+    width: 600px;
+    max-width: 100%;
+}
+
+/* 페이지 제목 */
+.board-create-title {
+    text-align: center;
+    font-size: 22px;
+    margin: 0 0 25px;
+    color: #222;
+}
+
+/* 게시글 작성 폼 */
+.board-create-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* 입력 영역 */
+.board-create-field label,
+.category-field label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+/* 제목 입력창 */
+.board-create-field input {
+    width: 100%;
+    height: 48px;
+    padding: 0 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background-color: white;
+    color: #222;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* 일반 텍스트 입력창 */
+.board-create-field textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background-color: white;
+    color: #222;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+/* 입력창 포커스 */
+.board-create-field input:focus,
+.board-create-field textarea:focus {
+    outline: none;
+    border-color: #35aa39;
+}
+
+/* 카테고리 영역 */
+.category-field {
+    position: relative;
+    width: 100%;
+}
+
+/* 카테고리 선택 버튼 */
+.category-trigger {
+    width: 100%;
+    height: 48px;
+    padding: 0 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background-color: white;
+    color: #222;
+    font-size: 14px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.category-trigger:focus,
+.category-trigger:hover {
+    outline: none;
+    border-color: #35aa39;
+}
+
+/* 카테고리 드롭다운 */
+.category-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    margin-top: 5px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    overflow: hidden;
+    z-index: 100;
+}
+
+/* 좌우 목록 */
+.category-columns {
+    display: flex;
+    height: 260px;
+}
+
+.category-main,
+.category-sub {
+    width: 50%;
+    padding: 10px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.category-main {
+    border-right: 1px solid #ddd;
+}
+
+/* 카테고리 항목 */
+.category-item {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background-color: white;
+    color: #222;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.category-item:hover {
+    background-color: #f5f5f5;
+}
+
+.category-item.active {
+    background-color: #eaf7ea;
+    color: #35aa39;
+    font-weight: bold;
+}
+
+/* 카테고리 하단 버튼 */
+.category-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    border-top: 1px solid #ddd;
+}
+
+.category-footer button {
+    height: 38px;
+    padding: 0 15px;
+    border: none;
+    border-radius: 7px;
+    background-color: #eee;
+    color: #444;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.category-footer .category-apply {
+    background-color: #35aa39;
+    color: white;
+}
+
+.category-footer .category-apply:hover {
+    background-color: #2b9230;
+}
+
+.category-footer .category-apply:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* 마크다운 에디터 전체 */
+.board-create-field .w-md-editor {
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background-color: white;
+    box-shadow: none;
+    overflow: hidden;
+}
+
+/* 마크다운 툴바 */
+.board-create-field .w-md-editor-toolbar {
+    background-color: #f8f8f8;
+    border-bottom: 1px solid #ddd;
+    padding: 8px;
+    box-shadow: none;
+}
+
+/* 툴바 버튼 */
+.board-create-field .w-md-editor-toolbar button {
+    color: #444;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.board-create-field .w-md-editor-toolbar button:hover {
+    background-color: #eaf7ea;
+    color: #35aa39;
+}
+
+/* 마크다운 에디터 포커스 */
+.board-create-field .w-md-editor:focus-within {
+    border-color: #35aa39;
+}
+
+/* 마크다운 편집 영역 */
+/* .board-create-field .w-md-editor-content,
+.board-create-field .w-md-editor-text,
+.board-create-field .w-md-editor-text-input,
+.board-create-field .w-md-editor-text-pre {
+    background-color: white;
+    color: #222;
+    font-size: 14px;
+    line-height: 1.6;
+} */
+
+.board-create-field .w-md-editor-content {
+    background-color: white;
+}
+
+.board-create-field .w-md-editor-text {
+    background-color: white;
+}
+
+.board-create-field .w-md-editor-text-input {
+    color: transparent !important;
+    -webkit-text-fill-color: transparent !important;
+    caret-color: #222 !important;
+    background-color: transparent !important;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.board-create-field .w-md-editor-text-pre {
+    color: #222 !important;
+    background-color: white !important;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* 미리보기 영역 */
+.board-create-field .w-md-editor-preview {
+    background-color: white;
+    color: #222;
+}
+
+/* 마크다운 미리보기 제목 */
+.board-create-field .wmde-markdown h1,
+.board-create-field .wmde-markdown h2,
+.board-create-field .wmde-markdown h3 {
+    color: #222;
+    border-bottom-color: #ddd;
+}
+
+/* 코드블록 */
+.board-create-field .wmde-markdown pre {
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    padding: 12px;
+}
+
+/* 저장 및 취소 버튼 영역 */
+.board-create-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 5px;
+}
+
+/* 공통 버튼 */
+.board-create-buttons button {
+    flex: 1;
+    height: 50px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* 취소 버튼 */
+.board-create-cancel {
+    background-color: #eee;
+    color: #444;
+}
+
+.board-create-cancel:hover {
+    background-color: #ddd;
+}
+
+/* 저장 버튼 */
+.board-create-submit {
+    background-color: #35aa39;
+    color: white;
+}
+
+.board-create-submit:hover {
+    background-color: #2b9230;
+}
+
+/* 유사 FAQ 추천 영역 */
+.similar-faq-section {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.similar-faq-section h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.similar-faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.similar-faq-item {
+    padding: 15px;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    background-color: #fafafa;
+}
+
+.similar-faq-item h4 {
+    margin: 0 0 8px;
+    font-size: 15px;
+}
+
+.similar-faq-item p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+    white-space: pre-wrap;
+}
+
+.faq-error {
+    color: #d9534f;
+}
+
+/* 모바일 대응 */
+@media (max-width: 600px) {
+    .board-create-page {
+        padding: 30px 15px;
+    }
+
+    .board-create-container {
+        width: 100%;
+    }
+
+    .category-columns {
+        height: 230px;
+    }
+}

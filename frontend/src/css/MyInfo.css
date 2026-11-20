@@ -1,0 +1,95 @@
+/* 전체 영역 */
+.myinfo-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 30px 0;
+  box-sizing: border-box;
+}
+
+/* 회원 정보 카드 */
+.myinfo-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 36px 40px;
+  box-sizing: border-box;
+
+  background-color: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+}
+
+/* 상단 정보 */
+.myinfo-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 25px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.myinfo-icon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #e8f5e9;
+  border-radius: 50%;
+  font-size: 25px;
+}
+
+.myinfo-header h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+}
+
+.myinfo-header p {
+  margin: 0;
+  color: #888;
+  font-size: 12px;
+}
+
+/* 회원 정보 목록 */
+.myinfo-list {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 각 항목 */
+.myinfo-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+
+  padding: 20px 4px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.myinfo-row:last-child {
+  border-bottom: none;
+}
+
+/* 항목 이름 */
+.myinfo-label {
+  color: #777;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+/* 회원 정보 값 */
+.myinfo-value {
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+}

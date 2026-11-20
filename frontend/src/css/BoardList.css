@@ -1,0 +1,286 @@
+
+/* 게시판 전체 */
+.board-container {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 20px;
+  color: #333;
+}
+
+/* 제목, 검색창, 글쓰기 버튼 */
+.board-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.board-header h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* 글쓰기 버튼 */
+.board-write-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 0 20px;
+  height: 42px;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.board-write-btn:hover {
+  background: #1d4ed8;
+}
+
+/* 게시글 개수 */
+.board-count {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+/* 게시판 테이블 */
+.board-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.board-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 14px;
+}
+
+.board-table thead {
+  background-color: #f8fafc;
+  border-top: 2px solid #334155;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 6px;
+  margin-top: 20px;
+}
+
+.pagination .active {
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+}
+
+.board-table th {
+  padding: 16px 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.board-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.board-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+/* 번호 */
+.board-table th:first-child,
+.board-table td:first-child {
+  width: 70px;
+}
+
+/* 제목 */
+.board-title {
+  text-align: left;
+  width: 55%;
+}
+
+.board-title a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.board-title a:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+/* 빈 목록 */
+.board-empty {
+  padding: 50px 0 !important;
+  color: #888;
+}
+
+/* 검색 영역 */
+.board-search {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  gap: 10px;
+  margin: 0;
+}
+
+/* 검색 입력창 */
+.board-search input {
+  width: 315px;
+  max-width: 100%;
+  min-width: 0;
+  height: 42px;
+  padding: 0 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  box-sizing: border-box;
+  outline: none;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.board-search input:focus {
+  border-color: #2563eb;
+}
+
+.board-search input::placeholder {
+  color: #9ca3af;
+}
+
+/* 검색 버튼 */
+.board-search button {
+  height: 42px;
+  padding: 0 22px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.2s;
+}
+
+.board-search button:hover {
+  background-color: #1d4ed8;
+}
+
+/* 페이지네이션 영역 */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+/* 페이지 번호 버튼 */
+.pagination button {
+  min-width: 38px;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: white;
+  color: #374151;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+/* 마우스 올렸을 때 */
+.pagination button:hover {
+  background-color: #eff6ff;
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+/* 키보드 포커스 */
+.pagination button:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+/* 게시판 제목 + 카테고리 */
+.board-title-group {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+/* Q&A 게시판 제목 */
+.board-title-group h2 {
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* 카테고리 선택 영역 */
+.board-title-group > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 카테고리 선택 박스 */
+.board-title-group select {
+  min-width: 110px;
+  height: 38px;
+  padding: 0 12px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+
+  background-color: #fff;
+  color: #333;
+
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+
+  transition: border-color 0.2s;
+}
+
+/* 마우스를 올렸을 때 */
+.board-title-group select:hover {
+  border-color: #2563eb;
+}
+
+/* 카테고리 선택 중 */
+.board-title-group select:focus {
+  border-color: #2563eb;
+}
+
+.answer-count {
+  margin-left: 6px;
+  color: #888;
+  font-size: 13px;
+}
+
+/* 화면이 좁아졌을 때 */
+@media (max-width: 900px) {
+  .board-title-group {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .board-title-group select {
+    min-width: 95px;
+  }
+}

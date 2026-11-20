@@ -1,0 +1,99 @@
+/* 마이페이지 전체 */
+.mypage-container {
+  display: flex;
+  min-height: calc(100vh - 80px);
+  align-items: stretch;
+  background-color: #fff;
+}
+
+.mypage-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  padding: 35px 20px;
+  box-sizing: border-box;
+
+  background-color: #f8f9fa;
+  border-right: 1px solid #e5e5e5;
+
+  display: flex;
+  flex-direction: column;
+
+  /* 추가 */
+  height: calc(100vh - 80px);
+  position: sticky;
+  top: 80p
+}
+
+/* 사이드바 제목 */
+.sidebar-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 35px 10px;
+  color: #222;
+}
+
+/* 메뉴 영역 */
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+/* 메뉴 버튼 */
+.sidebar-menu button {
+  width: 100%;
+  padding: 15px 14px;
+
+  border: none;
+  border-radius: 8px;
+  background-color: transparent;
+
+  text-align: left;
+  font-size: 14px;
+  color: #444;
+  cursor: pointer;
+
+  transition: background-color 0.2s;
+}
+
+/* 마우스를 올렸을 때 */
+.sidebar-menu button:hover {
+  background-color: #e8f5e9;
+  color: #35aa39;
+}
+
+/* 현재 선택한 메뉴 */
+.sidebar-menu button.active {
+  background-color: #e8f5e9;
+  color: #35aa39;
+  font-weight: 600;
+}
+
+/* 회원 탈퇴 버튼 */
+.sidebar-menu .sidebar-delete {
+  margin-top: auto;
+  padding: 15px 14px;
+
+  border: none;
+  background: transparent;
+  text-align: left;
+
+  color: #dc3545;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.sidebar-menu .sidebar-delete:hover {
+  background-color: #fce8e8;
+  color: #dc3545;
+  border-radius: 8px;
+}
+
+/* 오른쪽 콘텐츠 */
+.mypage-content {
+  flex: 1;
+  min-width: 0;
+  padding: 45px 55px;
+  box-sizing: border-box;
+}

@@ -1,0 +1,370 @@
+
+/* 게시글 상세 전체 */
+.question-detail-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+    color: #333;
+    box-sizing: border-box;
+}
+
+/* 상세 페이지 제목 */
+.question-detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.question-detail-header h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* 게시글 정보 영역 */
+.question-detail-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background-color: #f8fafc;
+    border-top: 2px solid #334155;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+/* 작성자와 작성일 */
+.question-detail-author {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.question-detail-nickname {
+    font-weight: 600;
+    color: #333;
+}
+
+.question-detail-date,
+.question-detail-views {
+    color: #666;
+}
+
+/* 게시글 제목 */
+.question-detail-title {
+    padding: 25px 20px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+/* 게시글 내용 */
+.question-detail-content {
+    min-height: 250px;
+    padding: 30px 20px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #444;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+/* 답변 영역 */
+.question-answer-section {
+    margin-top: 35px;
+}
+
+/* 답변 제목 + 생성 버튼 가로 정렬 */
+.answer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #334155;
+}
+
+/* 답변 제목 */
+.question-answer-section .answer-header h3 {
+    margin: 0;
+    padding: 0;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* 답변이 없을 때 */
+.question-answer-empty {
+    padding: 40px 0;
+    text-align: center;
+    color: #888;
+    font-size: 14px;
+}
+
+
+/* 답변 하나의 영역 */
+.question-answer-item {
+    padding: 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+/* 답변 생성 버튼 */
+.answer-create-btn {
+    padding: 9px 18px;
+    background-color: white;
+    color: #35aa39;
+    border: 1px solid #35aa39;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+}
+
+.answer-create-btn:hover {
+    background-color: #f0f9f0;
+}
+
+/* 답변 작성 영역 */
+.answer-write {
+    margin-top: 20px;
+}
+
+/* 답변 입력창 */
+.answer-write textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 16px;
+    box-sizing: border-box;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: white;
+    color: #333;
+    font-size: 14px;
+    font-family: inherit;
+    line-height: 1.7;
+    resize: vertical;
+    outline: none;
+}
+
+/* 입력창 선택 시 */
+.answer-write textarea:focus {
+    border-color: #35aa39;
+    box-shadow: 0 0 0 2px rgba(53, 170, 57, 0.1);
+}
+
+/* 저장, 취소 버튼 영역 */
+.answer-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+/* 버튼 공통 */
+.answer-buttons button {
+    padding: 9px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* 저장 버튼 */
+.answer-save-btn {
+    background-color: #35aa39;
+    color: white;
+    border: 1px solid #35aa39;
+}
+
+.answer-save-btn:hover {
+    background-color: #288b2c;
+}
+
+/* 취소 버튼 */
+.answer-cancel-btn {
+    background-color: white;
+    color: #666;
+    border: 1px solid #d1d5db;
+}
+
+.answer-cancel-btn:hover {
+    background-color: #f8fafc;
+}
+
+
+
+/* 모바일 */
+@media (max-width: 600px) {
+    .question-detail-container {
+        margin: 25px auto;
+        padding: 0 12px;
+    }
+
+    .question-detail-header h2 {
+        font-size: 22px;
+    }
+
+    .question-detail-info {
+        padding: 14px 12px;
+        font-size: 13px;
+    }
+
+    .question-detail-author {
+        gap: 8px;
+    }
+
+    .question-detail-title {
+        padding: 20px 12px;
+        font-size: 19px;
+    }
+
+    .question-detail-content {
+        padding: 25px 12px;
+        font-size: 14px;
+    }
+
+    .answer-create-btn {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+    .answer-write textarea {
+        min-height: 120px;
+    }
+
+}
+
+/* 답변 작성자와 날짜 전체 영역 */
+.question-answer-author {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+/* 작성자, 글쓴이, 채택 표시 */
+.question-answer-author-info {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* 날짜 오른쪽 정렬 */
+.question-answer-date {
+    margin-left: auto;
+    color: #999;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+/* 답변 내용 */
+.question-answer-content {
+    margin-bottom: 15px;
+    font-size: 15px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+/* 답변 수정 및 삭제 버튼 */
+.question-answer-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.question-answer-buttons button {
+    padding: 7px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* 답변 수정 입력 영역 */
+.question-answer-edit textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    resize: vertical;
+    font-size: 14px;
+}
+
+/* 답변 수정 영역 버튼 */
+.question-answer-edit button {
+    margin-top: 10px;
+    margin-right: 8px;
+    padding: 8px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* 답변 삭제 확인창 */
+.question-delete-modal {
+    margin-top: 20px;
+    padding: 25px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background-color: #f8fafc;
+}
+
+.question-delete-modal p {
+    margin: 0 0 20px;
+    font-size: 15px;
+}
+
+.question-delete-modal button {
+    margin-right: 8px;
+    padding: 8px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+
+
+.question-author-badge {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 3px 8px;
+    background-color: #eaf3ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+/* 게시글 수정 및 삭제 버튼 */
+.post-action-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.post-action-buttons button {
+    padding: 7px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
