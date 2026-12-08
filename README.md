@@ -22,7 +22,7 @@ AI 키워드 요약 및 자동작성 FAQ
 | 김승조 | 김종민 | 박재범 | 오태경 | 백효빈|
 | :---: | :---: | :---: | :---: | :---: |
 | [<img src="https://github.com/Joe19940615.png" width="100" />](https://github.com/Joe19940615) | [<img src="https://github.com/jmk9933.png" width="100" />](https://github.com/jmk9933) | [<img src="https://github.com/Nesela.png" width="100" />](https://github.com/Nesela) | [<img src="https://github.com/ohtk1234.png" width="100" />](https://github.com/ohtk1234) | [<img src="https://github.com/EVE-bk.png" width="100" />](https://github.com/EVE-bk) |
-| BE / FE | BE / FE | BE / FE | FE / FE / 팀장 | BE / FE | BE / FE |
+| BE / FE | BE / FE | BE / FE | BE / FE / 팀장 | BE / FE | BE / FE |
 
 ## 🔨 주요 기술
 
